@@ -1,0 +1,42 @@
+
+# FASTAPI
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+email-validator
+
+# DATABASE - POSTGRESQL
+sqlalchemy
+psycopg[binary]
+
+# AUTHENTICATION AND SECURITY
+pwdlib[argon2]
+PyJWT
+
+# LANGCHAIN
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+
+# LANGGRAPH
+langgraph
+langgraph-checkpoint-sqlite
+langgraph-checkpoint-postgres
+
+# VECTOR DATABASE
+faiss-cpu
+
+# PDF PROCESSING
+pypdf
+python-docx
+rapidocr-onnxruntime
+
+# TOOLS
+requests
+duckduckgo-search
